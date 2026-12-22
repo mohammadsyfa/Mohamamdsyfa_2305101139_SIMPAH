@@ -138,8 +138,8 @@ File `app/google-services.json` pada repository terhubung ke proyek Firebase mil
 
 | Peran | Email | Kata sandi |
 |---|---|---|
-| Warga | [ISI] | [ISI] |
-| Pengurus | [DIKIRIM LEWAT PESAN PENGUMPULAN] | [DIKIRIM LEWAT PESAN PENGUMPULAN] |
+| Warga | yadi22@gmail.com | 123456 |
+| Pengurus | huri21@gmail.com | 123456 |
 
 ## Screenshot Hasil Implementasi
 

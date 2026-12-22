@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/berandaPengurusFragment" android:icon="@android:drawable/ic_menu_myplaces" android:title="Beranda"/>
+    <item android:id="@+id/pengajuanFragment" android:icon="@android:drawable/ic_menu_agenda" android:title="Pengajuan"/>
+    <item android:id="@+id/dataWargaFragment" android:icon="@android:drawable/ic_menu_info_details" android:title="Warga"/>
+    <item android:id="@+id/profilFragment" android:icon="@android:drawable/ic_menu_manage" android:title="Profil"/>
+</menu>

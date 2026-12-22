@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51571268215",
+    "project_id": "simpah-caee8",
+    "storage_bucket": "simpah-caee8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51571268215:android:4b9237ad7ec0e1b51ec472",
+        "android_client_info": {
+          "package_name": "com.example.simpah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYlzd_KVE-O1rZ6Iu8trgvCRsTJmGRRcs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

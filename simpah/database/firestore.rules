@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function masuk() {
+      return request.auth != null;
+    }
+    function dataSaya() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function pengurus() {
+      return masuk() && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+             && dataSaya().peran == 'PENGURUS';
+    }
+
+    // Profil pengguna
+    match /users/{uid} {
+      allow read: if masuk() && (request.auth.uid == uid || pengurus());
+      // Pendaftaran lewat aplikasi hanya boleh menjadi WARGA
+      allow create: if masuk() && request.auth.uid == uid
+                    && request.resource.data.peran == 'WARGA';
+      // Pengguna boleh ubah profilnya sendiri, tapi tidak boleh mengubah peran
+      allow update: if masuk() && request.auth.uid == uid
+                    && request.resource.data.peran == resource.data.peran;
+      allow delete: if false;
+    }
+
+    // Harga sampah dan jadwal: semua pengguna login boleh baca, hanya pengurus boleh ubah
+    match /harga/{id} {
+      allow read: if masuk();
+      allow write: if pengurus();
+    }
+    match /jadwal/{id} {
+      allow read: if masuk();
+      allow write: if pengurus();
+    }
+
+    // Setoran: warga hanya melihat dan membuat miliknya sendiri (status awal Menunggu)
+    match /setoran/{id} {
+      allow read: if masuk() && (resource.data.idWarga == request.auth.uid || pengurus());
+      allow create: if masuk() && (
+        (request.resource.data.idWarga == request.auth.uid
+          && request.resource.data.status == 'Menunggu')
+        || pengurus());
+      allow update, delete: if pengurus();
+    }
+
+    // Penarikan: sama seperti setoran
+    match /penarikan/{id} {
+      allow read: if masuk() && (resource.data.idWarga == request.auth.uid || pengurus());
+      allow create: if masuk() && (
+        (request.resource.data.idWarga == request.auth.uid
+          && request.resource.data.status == 'Menunggu')
+        || pengurus());
+      allow update, delete: if pengurus();
+    }
+  }
+}

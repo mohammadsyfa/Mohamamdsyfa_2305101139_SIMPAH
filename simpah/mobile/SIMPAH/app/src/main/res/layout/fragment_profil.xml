@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FAFAFA" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#212121" android:text="Profil" android:textSize="22sp" android:textStyle="bold"/>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:cardCornerRadius="12dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#212121" android:id="@+id/tvNama" android:textSize="20sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#2E7D32" android:id="@+id/tvPeran"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#212121" android:id="@+id/tvEmail" android:layout_marginTop="12dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#212121" android:id="@+id/tvAlamat" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <Button android:id="@+id/btnUbah" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="16dp" android:text="Ubah profil" style="@style/Widget.Material3.Button.TextButton"/>
+    <Button android:id="@+id/btnKeluar" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:text="Keluar" android:backgroundTint="#C62828"/>
+</LinearLayout>

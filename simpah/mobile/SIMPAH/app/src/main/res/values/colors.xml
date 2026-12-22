@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="hijau_utama">#2E7D32</color>
+    <color name="hijau_tua">#1B5E20</color>
+    <color name="hijau_muda">#E8F5E9</color>
+    <color name="aksen">#F9A825</color>
+    <color name="teks_utama">#212121</color>
+    <color name="teks_sekunder">#757575</color>
+    <color name="latar">#FAFAFA</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="merah">#C62828</color>
+</resources>

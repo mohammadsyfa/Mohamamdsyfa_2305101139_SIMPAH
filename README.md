@@ -5,9 +5,9 @@
 - Nama: Mohammad Syfa Eka Cahyo
 - NIM: 2305101139
 - Kelas: 7B
-- Program Studi: [ISI PROGRAM STUDI]
+- Program Studi: Teknik informatika
 - Mata Kuliah: Pemrograman Mobile
-- Tahun Akademik: [ISI, mis. 2026/2027 Ganjil]
+- Tahun Akademik: 2026/2027
 
 ## Deskripsi Proyek
 
